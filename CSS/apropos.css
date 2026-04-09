@@ -1,0 +1,27 @@
+.heroes{
+    height: 400px;
+    background-color: aqua;
+}
+
+.bg-image{
+    background-image:  linear-gradient(#0d008144), url(../ASSET/IMAGE/BG3.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+}
+
+/* transition formation */
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-20px)
+}
+.Footer ul li a{
+    transition: 0.3s;
+    color: white;
+}
+.Footer ul li a:hover{
+    color: #0d6efd;
+}
